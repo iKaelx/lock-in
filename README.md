@@ -1,6 +1,22 @@
 # Lock-in
 
-Lock-in is a responsive smart study planner built with React, TypeScript, Vite, Tailwind CSS, Supabase, TanStack Query, Recharts, and date-fns.
+Lock-in
+
+Turn every study hour into progress. Lock-in is a responsive study planner that helps students build realistic weekly plans and stay ahead of deadlines.
+
+# Features : 
+- 🧠 Smart weekly planning: prioritizes subjects by difficulty, priority, understanding level, task deadlines and upcoming exams 
+- 🔁 Revision sessions: labels sessions as revision when an exam is within 14 days 
+- 📋 Subjects, tasks and exams: keeps your workload in one place 
+- 📅 Calendar and notes: personal events and private study notes 
+- ⏱️ Study timer for focused sessions 
+- 📊 Analytics to see your progress 
+- 🔐 User accounts: sign up, sign in and password reset through Supabase Auth 
+- 🌙 Light and dark mode, with layouts for desktop and mobile
+
+# Tech stack
+
+React 19 · TypeScript · Vite · Tailwind CSS · Supabase · TanStack Query · React Router · Recharts · date-fns · Vitest
 
 ## Local setup
 
