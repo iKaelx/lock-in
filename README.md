@@ -47,4 +47,8 @@ npm run lint
 
 ## Monetization
 
-Core features are free. Ads and payment behavior are disabled by default in `src/config/index.ts`. The entitlement module is at `src/lib/entitlements.ts`.
+The current planner, subject/task/exam management, calendar, notes, focus timer, and basic analytics remain Free. Pro-only feature flags and the one-time passes (300 DZD for 30 days or 2,000 DZD for 365 days; no auto-renewal) are defined in `src/config/plans.ts`. Pro access expires according to the user's `pro_expires_at` value in `user_subscriptions`; expired or missing expiry values do not grant Pro.
+
+Apply the new SQL migration in `supabase/migrations` before deploying. Authenticated clients can read their subscription but cannot write plan or expiry values. Vercel Functions that serve Pro features must call `requirePro` from `api/_lib/pro-access.ts`; configure `SUPABASE_URL`, `SUPABASE_PUBLISHABLE_KEY`, and `SUPABASE_SERVICE_ROLE_KEY` as server-side environment variables in Vercel. Never prefix the service-role key with `VITE_` or expose it to the browser.
+
+The payment gateway and checkout/webhook setup are intentionally not part of Phase 1. Configure the selected gateway only after its official integration details and settlement requirements are reviewed.
